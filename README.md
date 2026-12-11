@@ -1,10 +1,10 @@
 # yuushou-dct-corporation
 
-日本のインディー開発者 **yuushou-dct-corporation** の作品紹介です。Windows向けタイピングゲームシリーズ「**TAI-SETSUNA-瞬**」と、ブラウザーで遊べる無料タイピング練習を公開しています。
+日本のインディー開発者 **yuushou-dct-corporation** の作品紹介です。Windows向けタイピングゲームシリーズ「**TAI-SETSUNA-瞬**」、Android向けの照明アプリ、ブラウザーで遊べる無料タイピング練習を公開しています。
 
-**yuushou-dct-corporation** is an independent developer based in Japan. Explore **TAI-SETSUNA-瞬**, a series of typing games for Windows, and try free English typing practice in your browser.
+**yuushou-dct-corporation** is an independent developer based in Japan. Explore **TAI-SETSUNA-瞬**, a series of typing games for Windows. You can also try our Android screen-light app and free English typing practice in your browser.
 
-[Windowsゲーム・アプリ / Windows games and apps](#windows) · [無料ブラウザー作品 / Free browser games](#browser)
+[Windowsゲーム・アプリ / Windows games and apps](#windows) · [Androidアプリ / Android apps](#android) · [無料ブラウザー作品 / Free browser games](#browser)
 
 ## Windows
 
@@ -49,6 +49,36 @@ Take on GYOROEYE, the big-eyed cat goalkeeper, in a soccer penalty shootout. Pic
 - **プレイ環境 / Play options** — 日英インターフェース。オフラインでプレイ可能。Japanese and English interface with offline play.
 
 **配信先 / Stores** · [Microsoft Store](https://apps.microsoft.com/detail/9n2md7256zgv) · [itch.io](https://yuushou-dct-corporation.itch.io/tai-setsuna-soccer-pk) · [Payhip](https://payhip.com/b/JPG1M)
+
+### TAI-SETSUNA-瞬 紙飛行機版 / Paper Flight
+
+![TAI-SETSUNA-瞬 紙飛行機版の紹介画像 / Paper Flight product artwork](assets/paper-flight.webp)
+
+英字A〜Zと数字0〜9を順番に打ち、紙飛行機を進めるWindows向けタイピングゲームです。キーボードを使い始めた人やお子さまも、ゆっくり流れる文字を一つずつ練習できます。
+
+Guide a paper plane by typing letters A–Z and digits 0–9 in order. The characters scroll slowly, giving beginners and children time to find each key.
+
+- **1文字＝1メートル / One character per meter** — 正しく打つたびに紙飛行機が1メートル前へ進みます。Each correct character moves the plane one meter forward.
+- **保存と再開 / Save and continue** — 途中で保存し、次回は続きから再開できます。Save your progress and continue in short sessions.
+- **プレイ環境 / Play options** — 日英インターフェース。オフラインでプレイ可能。Japanese and English interface with offline play.
+
+**配信先 / Stores** · [Microsoft Store](https://apps.microsoft.com/detail/9p9drp5t1lnw) · [itch.io](https://yuushou-dct-corporation.itch.io/tai-setsuna-paper-flight) · [Payhip](https://payhip.com/b/NvdBz)
+
+## Android
+
+### yuushou-dct 携帯蛍光灯 / Portable Light
+
+![yuushou-dct 携帯蛍光灯の紹介画像 / Portable Light product artwork](assets/portable-light.webp)
+
+Android端末の画面を照明として使うアプリです。起動するとすぐにアプリの画面が最大輝度の白一色になり、画面を1回タップすると終了します。
+
+Use your Android screen as a light. The app opens straight to a white screen at maximum brightness for its own window. Tap once to close it.
+
+- **点灯中の動作 / While lit** — 白い画面の表示中は、自動消灯を抑えます。The screen stays awake while the light is on.
+- **画面の明るさ / Screen brightness** — 終了時や別のアプリに切り替えたときに、このアプリの輝度指定を解除します。The brightness override clears when the app closes or goes into the background.
+- **対応環境 / Platform** — Android 7.0以降。Android 7.0 or later.
+
+**配信先 / Stores** · [itch.io](https://yuushou-dct-corporation.itch.io/yuushou-dct-portable-light) · [Payhip](https://payhip.com/b/t4c62)
 
 ## Browser
 
